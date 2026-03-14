@@ -1,0 +1,32 @@
+{
+  "name": "chainpass",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "cross-env NODE_OPTIONS=--max-old-space-size=8192 NEXT_DISABLE_TURBOPACK=1 next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@perawallet/connect": "^1.5.1",
+    "algosdk": "^3.5.2",
+    "framer-motion": "^12.35.2",
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-confetti": "^6.4.0",
+    "react-dom": "19.2.3",
+    "react-qr-code": "^2.0.18"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "cross-env": "^7",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "tailwindcss": "^4.2.1",
+    "typescript": "^5"
+  }
+}
