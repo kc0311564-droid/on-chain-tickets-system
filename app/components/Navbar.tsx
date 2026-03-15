@@ -18,22 +18,13 @@ export default function Navbar() {
           Home
         </Link>
 
-        <a href="/dashboard" className="hover:text-pink-400">
+        <Link href="/dashboard" className="hover:text-pink-400">
           Dashboard
-        </a>
+        </Link>
 
-        <a href="/marketplace" className="hover:text-pink-400">
+        <Link href="/marketplace" className="hover:text-pink-400">
           Marketplace
-        </a>
-
-<div>
-
-<Navbar />
-
-<h1>On-Chain Ticketing Marketplace</h1>
-
-</div>
-
+        </Link>
 
       </div>
 
